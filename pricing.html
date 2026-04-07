@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="View transparent pricing options for NexFlow. We offer plans that scale perfectly with your individual, pro, or enterprise needs.">
+    <meta name="keywords" content="pricing, NexFlow, plans, enterprise, pro, cost, workflow engine">
+    <title>Pricing | NexFlow Prototype</title>
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container header-inner">
+            <a href="index.html" class="logo">
+                <i data-lucide="refresh-cw"></i> NexFlow
+            </a>
+            <nav class="main-nav">
+                <ul>
+                    <li class="dropdown">
+                        <span class="dropdown-toggle"
+                            style="font-weight: 500; font-size: 0.9375rem; color: var(--text-muted);">Home <i
+                                data-lucide="chevron-down" style="width: 14px;"></i></span>
+                        <div class="dropdown-menu">
+                            <a href="index.html" class="dropdown-item">Home 1 (Classic)</a>
+                            <a href="home-premium.html" class="dropdown-item">Home 2 (Premium)</a>
+                        </div>
+                    </li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="features.html">Features</a></li>
+                    <li><a href="pricing.html" class="active">Pricing</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="dashboard/overview.html">Dashboard</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <label class="theme-switch" title="Toggle Theme">
+                    <input type="checkbox" class="theme-toggle-input" id="theme-toggle-checkbox">
+                    <span class="theme-slider">
+                        <i data-lucide="sun"></i>
+                        <i data-lucide="moon" style="margin-left: auto;"></i>
+                    </span>
+                </label>
+                <button id="rtl-toggle" class="btn-icon" title="Toggle RTL"><i data-lucide="languages"></i></button>
+                <button class="hamburger" id="hamburger-btn"
+                    aria-label="Open menu"><span></span><span></span><span></span></button>
+                <a href="signup.html" class="btn btn-primary">Sign Up</a>
+            </div>
+        </div>
+    </header>
+
+    <main style="margin-top: var(--header-h);">
+        <section class="pricing-hero">
+            <div class="container center-content">
+                <h1 style="font-size: 3.5rem; margin-bottom: 24px;">Simple, Transparent Pricing</h1>
+                <p style="font-size: 1.25rem; color: var(--text-muted); margin-bottom: 40px;">Choose the plan that fits
+                    your team's needs. Scale as you grow.</p>
+
+                <div
+                    style="display: flex; align-items: center; justify-content: center; gap: 16px; margin-bottom: 60px;">
+                    <span style="font-weight: 600;">Monthly</span>
+                    <label class="switch" style="position: relative; display: inline-block; width: 60px; height: 34px;">
+                        <input type="checkbox" id="billing-toggle" style="opacity: 0; width: 0; height: 0;">
+                        <span
+                            style="position: absolute; cursor: pointer; top: 0; left: 0; right: 0; bottom: 0; background-color: var(--border); border-radius: 34px; transition: .4s;">
+                            <span
+                                style="position: absolute; content: ''; height: 26px; width: 26px; left: 4px; bottom: 4px; background-color: white; border-radius: 50%; transition: .4s;"
+                                id="toggle-circle"></span>
+                        </span>
+                    </label>
+                    <span style="font-weight: 600;">Yearly <span
+                            style="color: var(--secondary); font-size: 0.8rem; background: rgba(16, 185, 129, 0.1); padding: 2px 8px; border-radius: 12px; margin-left: 4px;">Save
+                            20%</span></span>
+                </div>
+            </div>
+
+            <div class="container">
+                <div class="grid grid-3">
+                    <!-- Starter Plan -->
+                    <div class="card" style="display: flex; flex-direction: column;">
+                        <h3 style="font-size: 1.25rem; margin-bottom: 8px;">Starter</h3>
+                        <p style="color: var(--text-muted); margin-bottom: 24px;">Perfect for individual developers.</p>
+                        <div style="margin-bottom: 32px;">
+                            <span style="font-size: 2.5rem; font-weight: 800;">$</span>
+                            <span style="font-size: 3.5rem; font-weight: 800;" class="price-val" data-monthly="19"
+                                data-yearly="15">19</span>
+                            <span style="color: var(--text-muted);">/mo</span>
+                        </div>
+                        <ul style="margin-bottom: 40px; flex: 1;">
+                            <li style="display: flex; gap: 12px; margin-bottom: 12px;"><i data-lucide="check"
+                                    style="color: var(--secondary);"></i> 5 Active Projects</li>
+                            <li style="display: flex; gap: 12px; margin-bottom: 12px;"><i data-lucide="check"
+                                    style="color: var(--secondary);"></i> Basic Analytics</li>
+                            <li style="display: flex; gap: 12px; margin-bottom: 12px;"><i data-lucide="check"
+                                    style="color: var(--secondary);"></i> Community Support</li>
+                            <li style="display: flex; gap: 12px; margin-bottom: 12px;"><i data-lucide="check"
+                                    style="color: var(--secondary);"></i> 1GB Storage Space</li>
+                            <li style="display: flex; gap: 12px; margin-bottom: 12px;"><i data-lucide="check"
+                                    style="color: var(--secondary);"></i> Weekly Reports</li>
+                        </ul>
+                        <a href="signup.html" class="btn btn-secondary" style="width: 100%;">Get Started</a>
+                    </div>
+
+                    <!-- Pro Plan (Most Popular) -->
+                    <div class="card"
+                        style="border: 2px solid var(--primary); position: relative; transform: scale(1.05); z-index: 10; display: flex; flex-direction: column;">
+                        <div
+                            style="position: absolute; top: -14px; left: 50%; transform: translateX(-50%); background: var(--primary); color: white; padding: 4px 16px; border-radius: 20px; font-size: 0.75rem; font-weight: 700;">
+                            MOST POPULAR</div>
+                        <h3 style="font-size: 1.25rem; margin-bottom: 8px;">Pro</h3>
+                        <p style="color: var(--text-muted); margin-bottom: 24px;">Everything you need to scale.</p>
+                        <div style="margin-bottom: 32px;">
+                            <span style="font-size: 2.5rem; font-weight: 800;">$</span>
+                            <span style="font-size: 3.5rem; font-weight: 800;" class="price-val" data-monthly="49"
+                                data-yearly="39">49</span>
+                            <span style="color: var(--text-muted);">/mo</span>
+                        </div>
+                        <ul style="margin-bottom: 40px; flex: 1;">
+                            <li style="display: flex; gap: 12px; margin-bottom: 12px;"><i data-lucide="check"
+                                    style="color: var(--secondary);"></i> Unlimited Projects</li>
+                            <li style="display: flex; gap: 12px; margin-bottom: 12px;"><i data-lucide="check"
+                                    style="color: var(--secondary);"></i> Advanced Analytics</li>
+                            <li style="display: flex; gap: 12px; margin-bottom: 12px;"><i data-lucide="check"
+                                    style="color: var(--secondary);"></i> Priority Email Support</li>
+                            <li style="display: flex; gap: 12px; margin-bottom: 12px;"><i data-lucide="check"
+                                    style="color: var(--secondary);"></i> 20GB Storage Space</li>
+                            <li style="display: flex; gap: 12px; margin-bottom: 12px;"><i data-lucide="check"
+                                    style="color: var(--secondary);"></i> Custom Integrations</li>
+                            <li style="display: flex; gap: 12px; margin-bottom: 12px;"><i data-lucide="check"
+                                    style="color: var(--secondary);"></i> Team Collaboration</li>
+                            <li style="display: flex; gap: 12px; margin-bottom: 12px;"><i data-lucide="check"
+                                    style="color: var(--secondary);"></i> Daily Data Backups</li>
+                        </ul>
+                        <a href="signup.html" class="btn btn-primary" style="width: 100%;">Go Pro Today</a>
+                    </div>
+
+                    <!-- Enterprise Plan -->
+                    <div class="card" style="display: flex; flex-direction: column;">
+                        <h3 style="font-size: 1.25rem; margin-bottom: 8px;">Enterprise</h3>
+                        <p style="color: var(--text-muted); margin-bottom: 24px;">For large scale operations.</p>
+                        <div style="margin-bottom: 32px;">
+                            <span style="font-size: 2.5rem; font-weight: 800;">$</span>
+                            <span style="font-size: 3.5rem; font-weight: 800;" class="price-val" data-monthly="149"
+                                data-yearly="119">149</span>
+                            <span style="color: var(--text-muted);">/mo</span>
+                        </div>
+                        <ul style="margin-bottom: 40px; flex: 1;">
+                            <li style="display: flex; gap: 12px; margin-bottom: 12px;"><i data-lucide="check"
+                                    style="color: var(--secondary);"></i> Global Infrastructure</li>
+                            <li style="display: flex; gap: 12px; margin-bottom: 12px;"><i data-lucide="check"
+                                    style="color: var(--secondary);"></i> Real-time Analytics</li>
+                            <li style="display: flex; gap: 12px; margin-bottom: 12px;"><i data-lucide="check"
+                                    style="color: var(--secondary);"></i> Dedicated Account Manager</li>
+                            <li style="display: flex; gap: 12px; margin-bottom: 12px;"><i data-lucide="check"
+                                    style="color: var(--secondary);"></i> Enterprise SSD Storage</li>
+                            <li style="display: flex; gap: 12px; margin-bottom: 12px;"><i data-lucide="check"
+                                    style="color: var(--secondary);"></i> Multi-region Support</li>
+                            <li style="display: flex; gap: 12px; margin-bottom: 12px;"><i data-lucide="check"
+                                    style="color: var(--secondary);"></i> custom SLA Agreements</li>
+                        </ul>
+                        <a href="signup.html" class="btn btn-secondary" style="width: 100%;">Contact Sales</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Security & Enterprise (New Section 4) -->
+        <section
+            style="background: var(--bg-card); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+            <div class="container">
+                <div class="grid grid-2" style="align-items: center; gap: 80px;">
+                    <img src="https://picsum.photos/seed/security/600/400" alt="Security"
+                        style="border-radius: 20px; box-shadow: var(--shadow-lg);">
+                    <div>
+                        <span style="color: var(--secondary); font-weight: 700;">ENTERPRISE READY</span>
+                        <h2 style="font-size: 2.5rem; margin: 16px 0 24px;">Security without compromise</h2>
+                        <p style="color: var(--text-muted); font-size: 1.125rem; margin-bottom: 32px;">We provide SOC2
+                            Type II compliance, SSO integration, and role-based access control to ensure your enterprise
+                            logic remains secure.</p>
+                        <ul style="display: flex; flex-direction: column; gap: 12px; font-weight: 600;">
+                            <li style="display: flex; align-items: center; gap: 10px;"><i data-lucide="shield-check"
+                                    style="color: var(--primary);"></i> End-to-end Encryption</li>
+                            <li style="display: flex; align-items: center; gap: 10px;"><i data-lucide="shield-check"
+                                    style="color: var(--primary);"></i> 99.99% SLA Guarantee</li>
+                            <li style="display: flex; align-items: center; gap: 10px;"><i data-lucide="shield-check"
+                                    style="color: var(--primary);"></i> Audit Logs & Monitoring</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ (Section 5) -->
+        <section id="faq" style="background: var(--bg-page); border-top: 1px solid var(--border);">
+            <div class="container">
+                <div class="center-content">
+                    <h2 style="font-size: 2.5rem; margin-bottom: 24px;">Frequently Asked Questions</h2>
+                    <p style="color: var(--text-muted); margin-bottom: 60px;">Have questions? We're here to help.</p>
+                </div>
+                <div class="grid grid-2" style="max-width: 1000px; margin: 0 auto;">
+                    <div class="card">
+                        <h4 style="margin-bottom: 12px;">Can I switch plans later?</h4>
+                        <p style="color: var(--text-muted); font-size: 0.9375rem;">Yes, you can upgrade or downgrade
+                            your plan at any time from your dashboard settings. Changes apply immediately.</p>
+                    </div>
+                    <div class="card">
+                        <h4 style="margin-bottom: 12px;">Is there a free trial?</h4>
+                        <p style="color: var(--text-muted); font-size: 0.9375rem;">We offer a 14-day free trial for our
+                            Pro plan. No credit card required to start testing the features.</p>
+                    </div>
+                    <div class="card">
+                        <h4 style="margin-bottom: 12px;">What payment methods do you accept?</h4>
+                        <p style="color: var(--text-muted); font-size: 0.9375rem;">We accept all major credit cards,
+                            PayPal, and Apple Pay. For enterprise plans, we also support bank transfers.</p>
+                    </div>
+                    <div class="card">
+                        <h4 style="margin-bottom: 12px;">How secure is my data?</h4>
+                        <p style="color: var(--text-muted); font-size: 0.9375rem;">Your data is encrypted both at rest
+                            and in transit. we use industry-standard protocols to ensure top-tier security.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="logo" style="margin-bottom: 24px;"><i data-lucide="refresh-cw"></i> NexFlow</div>
+                    <p style="color: var(--text-muted); margin-bottom: 24px;">The modern workflow engine for developers
+                        who value speed, consistency, and beautiful design artifacts.</p>
+                    <div style="display: flex; gap: 12px; margin-top: 16px;">
+                        <a href="#" class="btn-icon" style="width: 32px; height: 32px;"><i
+                                class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" class="btn-icon" style="width: 32px; height: 32px;"><i
+                                class="fa-brands fa-github"></i></a>
+                        <a href="#" class="btn-icon" style="width: 32px; height: 32px;"><i
+                                class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#" class="btn-icon" style="width: 32px; height: 32px;"><i
+                                class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="btn-icon" style="width: 32px; height: 32px;"><i
+                                class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="btn-icon" style="width: 32px; height: 32px;"><i
+                                class="fa-brands fa-discord"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 style="margin-bottom: 24px;">Product</h4>
+                    <ul style="display: flex; flex-direction: column; gap: 12px; color: var(--text-muted);">
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                        <li><a href="login.html">Demo</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="margin-bottom: 24px;">Resources</h4>
+                    <ul style="display: flex; flex-direction: column; gap: 12px; color: var(--text-muted);">
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="#">Guides</a></li>
+                        <li><a href="#">Status</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="margin-bottom: 24px;">Legal</h4>
+                    <ul style="display: flex; flex-direction: column; gap: 12px; color: var(--text-muted);">
+                        <li><a href="#">Terms</a></li>
+                        <li><a href="#">Privacy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 NexFlow Technologies Inc.</p>
+
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+    <button id="scroll-to-top" title="Scroll to Top">
+        <i data-lucide="arrow-up"></i>
+    </button>
+    <script>
+        // Billing Toggle Logic
+        const billingToggle = document.getElementById('billing-toggle');
+        const toggleCircle = document.getElementById('toggle-circle');
+        const priceVals = document.querySelectorAll('.price-val');
+
+        billingToggle.addEventListener('change', () => {
+            if (billingToggle.checked) {
+                // Yearly
+                toggleCircle.style.left = '30px';
+                billingToggle.parentElement.style.backgroundColor = 'var(--primary)';
+                priceVals.forEach(p => p.textContent = p.dataset.yearly);
+            } else {
+                // Monthly
+                toggleCircle.style.left = '4px';
+                billingToggle.parentElement.style.backgroundColor = 'var(--border)';
+                priceVals.forEach(p => p.textContent = p.dataset.monthly);
+            }
+        });
+    </script>
+    <!-- Mobile Nav Overlay -->
+    <div class="mobile-nav-overlay" id="mobile-nav-overlay"></div>
+    <div class="mobile-nav-panel" id="mobile-nav-panel">
+        <div class="mobile-nav-header">
+            <span class="mobile-nav-group-label">Navigation</span>
+            <button id="mobile-nav-close" class="btn-icon" style="border:none;background:none;"><i
+                    data-lucide="x"></i></button>
+        </div>
+
+        <a href="index.html">Home (Classic)</a>
+        <a href="home-premium.html">Home (Premium)</a>
+        <a href="about.html">About</a>
+        <a href="features.html">Features</a>
+        <a href="pricing.html" class="active">Pricing</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+        <a href="dashboard/overview.html">Dashboard</a>
+        <a href="signup.html" class="btn btn-primary" style="width:100%;justify-content:center;">Sign Up</a>
+    </div>
+</body>
+
+</html>

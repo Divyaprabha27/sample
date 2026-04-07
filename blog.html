@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Read the latest insights, updates, and tutorials on NexFlow workflow engine and modern web development.">
+    <meta name="keywords" content="blog, news, updates, tutorials, NexFlow, web development">
+    <title>Blog | NexFlow Prototype</title>
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-inner">
+            <a href="index.html" class="logo">
+                <i data-lucide="refresh-cw"></i> NexFlow
+            </a>
+            <nav class="main-nav">
+                <ul>
+                    <li class="dropdown">
+                        <span class="dropdown-toggle"
+                            style="font-weight: 500; font-size: 0.9375rem; color: var(--text-muted);">Home <i
+                                data-lucide="chevron-down" style="width: 14px;"></i></span>
+                        <div class="dropdown-menu">
+                            <a href="index.html" class="dropdown-item">Home 1 (Classic)</a>
+                            <a href="home-premium.html" class="dropdown-item">Home 2 (Premium)</a>
+                        </div>
+                    </li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="features.html">Features</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="blog.html" class="active">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="dashboard/overview.html">Dashboard</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <label class="theme-switch" title="Toggle Theme">
+                    <input type="checkbox" class="theme-toggle-input" id="theme-toggle-checkbox">
+                    <span class="theme-slider">
+                        <i data-lucide="sun"></i>
+                        <i data-lucide="moon" style="margin-left: auto;"></i>
+                    </span>
+                </label>
+                <button id="rtl-toggle" class="btn-icon" title="Toggle RTL"><i data-lucide="languages"></i></button>
+                <button class="hamburger" id="hamburger-btn"
+                    aria-label="Open menu"><span></span><span></span><span></span></button>
+                <a href="signup.html" class="btn btn-primary">Sign Up</a>
+            </div>
+        </div>
+    </header>
+
+    <main style="padding-top: var(--header-h);">
+        <!-- Blog Hero -->
+        <section style="background: linear-gradient(180deg, var(--bg-card) 0%, var(--bg-page) 100%);">
+            <div class="container center-content">
+                <h1 style="font-size: 3.5rem; font-weight: 800; margin-bottom: 20px;">Insights & <span
+                        style="color: var(--primary);">Updates</span></h1>
+                <p style="font-size: 1.125rem; color: var(--text-muted);">Stay ahead of the curve with the latest news
+                    on workflow automation, design systems, and engineering excellence.</p>
+            </div>
+        </section>
+
+        <!-- Featured Post -->
+        <section style="padding-bottom: 0;">
+            <div class="container">
+                <div class="card"
+                    style="padding: 0; overflow: hidden; display: grid; grid-template-columns: 1.2fr 1fr; border: none; background: var(--bg-card);">
+                    <img src="https://picsum.photos/seed/featured/800/500" alt="Featured Post"
+                        style="width: 100%; height: 100%; object-fit: cover;">
+                    <div style="padding: 48px; display: flex; flex-direction: column; justify-content: center;">
+                        <span
+                            style="color: var(--primary); font-weight: 700; font-size: 0.8125rem; text-transform: uppercase; margin-bottom: 16px;">Product
+                            Update</span>
+                        <h2 style="font-size: 2rem; margin-bottom: 20px;">Introducing NexFlow 2.0: The Future of
+                            Node-Based Logic</h2>
+                        <p style="color: var(--text-muted); margin-bottom: 32px;">We've completely rewritten our core
+                            engine to provide a 10x performance boost in multi-step workflow execution. Discover how you
+                            can leverage these powers in your next project.</p>
+                        <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 32px;">
+                            <img src="https://i.pravatar.cc/150?u=ceo" alt="Author"
+                                style="width: 48px; height: 48px; border-radius: 50%;">
+                            <div>
+                                <h4 style="font-size: 0.9375rem;">David Miller</h4>
+                                <p style="font-size: 0.75rem; color: var(--text-muted);">CEO & Founder</p>
+                            </div>
+                        </div>
+                        <a href="#" class="btn btn-primary" style="width: fit-content;">Read Full Post</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Feed -->
+        <section>
+            <div class="container">
+                <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 48px;">
+                    <h2 style="font-size: 2.5rem;">Recent Articles</h2>
+                    <ul
+                        style="display: flex; gap: 24px; color: var(--text-muted); font-size: 0.875rem; font-weight: 600;">
+                        <li><a href="#" style="color: var(--primary);">All</a></li>
+                        <li><a href="#">Engineering</a></li>
+                        <li><a href="#">Design</a></li>
+                        <li><a href="#">Culture</a></li>
+                    </ul>
+                </div>
+
+                <div class="grid grid-3">
+                    <!-- Post 1 -->
+                    <div class="card" style="padding: 0; overflow: hidden; border: none; background: var(--bg-card);">
+                        <img src="https://picsum.photos/seed/post1/400/250" alt="Post 1"
+                            style="width: 100%; height: 200px; object-fit: cover;">
+                        <div style="padding: 24px;">
+                            <div style="display: flex; gap: 8px; margin-bottom: 12px;">
+                                <span
+                                    style="font-size: 0.75rem; font-weight: 700; color: var(--secondary);">Engineering</span>
+                                <span style="font-size: 0.75rem; color: var(--text-muted);">• 5 min read</span>
+                            </div>
+                            <h3 style="font-size: 1.25rem; margin-bottom: 12px;">Mastering React Server Components for
+                                High Speed</h3>
+                            <p style="color: var(--text-muted); font-size: 0.875rem; margin-bottom: 24px;">Learn how to
+                                optimize your dashboard performance using the latest architecture from React.</p>
+                            <a href="#"
+                                style="font-weight: 700; color: var(--primary); font-size: 0.875rem; display: flex; align-items: center; gap: 4px;">Read
+                                More <i data-lucide="arrow-right" style="width: 14px;"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Post 2 -->
+                    <div class="card" style="padding: 0; overflow: hidden; border: none; background: var(--bg-card);">
+                        <img src="https://picsum.photos/seed/post2/400/250" alt="Post 2"
+                            style="width: 100%; height: 200px; object-fit: cover;">
+                        <div style="padding: 24px;">
+                            <div style="display: flex; gap: 8px; margin-bottom: 12px;">
+                                <span style="font-size: 0.75rem; font-weight: 700; color: #f59e0b;">Design</span>
+                                <span style="font-size: 0.75rem; color: var(--text-muted);">• 8 min read</span>
+                            </div>
+                            <h3 style="font-size: 1.25rem; margin-bottom: 12px;">Why Glassmorphism is Making a
+                                High-Fidelity Comeback</h3>
+                            <p style="color: var(--text-muted); font-size: 0.875rem; margin-bottom: 24px;">Exploring the
+                                subtle usage of blur and transparency in modern enterprise UI design.</p>
+                            <a href="#"
+                                style="font-weight: 700; color: var(--primary); font-size: 0.875rem; display: flex; align-items: center; gap: 4px;">Read
+                                More <i data-lucide="arrow-right" style="width: 14px;"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Post 3 -->
+                    <div class="card" style="padding: 0; overflow: hidden; border: none; background: var(--bg-card);">
+                        <img src="https://picsum.photos/seed/post3/400/250" alt="Post 3"
+                            style="width: 100%; height: 200px; object-fit: cover;">
+                        <div style="padding: 24px;">
+                            <div style="display: flex; gap: 8px; margin-bottom: 12px;">
+                                <span style="font-size: 0.75rem; font-weight: 700; color: #ef4444;">Company</span>
+                                <span style="font-size: 0.75rem; color: var(--text-muted);">• 3 min read</span>
+                            </div>
+                            <h3 style="font-size: 1.25rem; margin-bottom: 12px;">Join Our Mission: NexFlow is Hiring for
+                                Remote Engineering</h3>
+                            <p style="color: var(--text-muted); font-size: 0.875rem; margin-bottom: 24px;">We're looking
+                                for passionate developers to help us build the next generation of logic bridging.</p>
+                            <a href="#"
+                                style="font-weight: 700; color: var(--primary); font-size: 0.875rem; display: flex; align-items: center; gap: 4px;">Read
+                                More <i data-lucide="arrow-right" style="width: 14px;"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="text-align: center; margin-top: 60px;">
+                    <button class="btn btn-secondary">Load More Stories</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trending Categories (New Section 4) -->
+        <section
+            style="background: var(--bg-card); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+            <div class="container">
+                <div class="center-content">
+                    <span
+                        style="color: var(--secondary); font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.8125rem;">Explore
+                        Topics</span>
+                    <h2 style="font-size: 2.5rem; margin: 16px 0 24px;">Discover what matters</h2>
+                </div>
+                <div class="grid grid-4" style="margin-top: 60px; gap: 32px;">
+                    <a href="#" class="card"
+                        style="padding: 32px; text-align: center; text-decoration: none; display: block; border-style: solid;">
+                        <i data-lucide="code"
+                            style="width: 40px; height: 40px; color: var(--primary); margin: 0 auto 20px;"></i>
+                        <h4 style="margin-bottom: 8px;">Engineering</h4>
+                        <p style="color: var(--text-muted); font-size: 0.875rem;">12 Articles</p>
+                    </a>
+                    <a href="#" class="card"
+                        style="padding: 32px; text-align: center; text-decoration: none; display: block; border-style: solid;">
+                        <i data-lucide="layout"
+                            style="width: 40px; height: 40px; color: var(--secondary); margin: 0 auto 20px;"></i>
+                        <h4 style="margin-bottom: 8px;">UI Design</h4>
+                        <p style="color: var(--text-muted); font-size: 0.875rem;">8 Articles</p>
+                    </a>
+                    <a href="#" class="card"
+                        style="padding: 32px; text-align: center; text-decoration: none; display: block; border-style: solid;">
+                        <i data-lucide="zap"
+                            style="width: 40px; height: 40px; color: #f59e0b; margin: 0 auto 20px;"></i>
+                        <h4 style="margin-bottom: 8px;">Productivity</h4>
+                        <p style="color: var(--text-muted); font-size: 0.875rem;">15 Articles</p>
+                    </a>
+                    <a href="#" class="card"
+                        style="padding: 32px; text-align: center; text-decoration: none; display: block; border-style: solid;">
+                        <i data-lucide="users"
+                            style="width: 40px; height: 40px; color: #ef4444; margin: 0 auto 20px;"></i>
+                        <h4 style="margin-bottom: 8px;">Community</h4>
+                        <p style="color: var(--text-muted); font-size: 0.875rem;">6 Articles</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter (Section 5) -->
+        <section id="features"
+            style="background: var(--bg-page); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+            <div class="container center-content">
+                <h2 style="font-size: 2.5rem; margin-bottom: 16px;">Subscribe to our newsletter</h2>
+                <p style="color: var(--text-muted); margin-bottom: 32px;">Get the latest articles, product updates, and
+                    industry insights delivered straight to your inbox.</p>
+                <form style="display: flex; gap: 12px; max-width: 480px; margin: 0 auto;">
+                    <input type="email" placeholder="you@example.com" required style="flex: 1;">
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+                <p style="font-size: 0.75rem; color: var(--text-muted); margin-top: 16px;">No spam. Ever. Unsubscribe at
+                    any time.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="logo" style="margin-bottom: 24px;"><i data-lucide="refresh-cw"></i> NexFlow</div>
+                    <p style="color: var(--text-muted); margin-bottom: 24px;">The modern workflow engine for developers
+                        who value speed, consistency, and beautiful design artifacts.</p>
+                    <div style="display: flex; gap: 12px; margin-top: 16px;">
+                        <a href="#" class="btn-icon" style="width: 32px; height: 32px;"><i
+                                class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" class="btn-icon" style="width: 32px; height: 32px;"><i
+                                class="fa-brands fa-github"></i></a>
+                        <a href="#" class="btn-icon" style="width: 32px; height: 32px;"><i
+                                class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#" class="btn-icon" style="width: 32px; height: 32px;"><i
+                                class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="btn-icon" style="width: 32px; height: 32px;"><i
+                                class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="btn-icon" style="width: 32px; height: 32px;"><i
+                                class="fa-brands fa-discord"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 style="margin-bottom: 24px;">Product</h4>
+                    <ul style="display: flex; flex-direction: column; gap: 12px; color: var(--text-muted);">
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                        <li><a href="login.html">Demo</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="margin-bottom: 24px;">Resources</h4>
+                    <ul style="display: flex; flex-direction: column; gap: 12px; color: var(--text-muted);">
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="#">Guides</a></li>
+                        <li><a href="#">Status</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="margin-bottom: 24px;">Legal</h4>
+                    <ul style="display: flex; flex-direction: column; gap: 12px; color: var(--text-muted);">
+                        <li><a href="#">Terms</a></li>
+                        <li><a href="#">Privacy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 NexFlow Technologies Inc.</p>
+
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+    <button id="scroll-to-top" title="Scroll to Top">
+        <i data-lucide="arrow-up"></i>
+    </button>
+    <!-- Mobile Nav Overlay -->
+    <div class="mobile-nav-overlay" id="mobile-nav-overlay"></div>
+    <div class="mobile-nav-panel" id="mobile-nav-panel">
+        <div class="mobile-nav-header">
+            <span class="mobile-nav-group-label">Navigation</span>
+            <button id="mobile-nav-close" class="btn-icon" style="border:none;background:none;"><i
+                    data-lucide="x"></i></button>
+        </div>
+
+        <a href="index.html">Home (Classic)</a>
+        <a href="home-premium.html">Home (Premium)</a>
+        <a href="about.html">About</a>
+        <a href="features.html">Features</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="blog.html" class="active">Blog</a>
+        <a href="contact.html">Contact</a>
+        <a href="dashboard/overview.html">Dashboard</a>
+        <a href="signup.html" class="btn btn-primary" style="width:100%;justify-content:center;">Sign Up</a>
+
+    </div>
+</body>
+
+</html>

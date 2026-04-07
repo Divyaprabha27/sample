@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Get in touch with the NexFlow team for support, sales inquiries, or technical questions. We're here to help.">
+    <meta name="keywords" content="contact, support, sales, NexFlow">
+    <title>Contact Us | NexFlow Prototype</title>
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-inner">
+            <a href="index.html" class="logo">
+                <i data-lucide="refresh-cw"></i> NexFlow
+            </a>
+            <nav class="main-nav">
+                <ul>
+                    <li class="dropdown">
+                        <span class="dropdown-toggle"
+                            style="font-weight: 500; font-size: 0.9375rem; color: var(--text-muted);">Home <i
+                                data-lucide="chevron-down" style="width: 14px;"></i></span>
+                        <div class="dropdown-menu">
+                            <a href="index.html" class="dropdown-item">Home 1 (Classic)</a>
+                            <a href="home-premium.html" class="dropdown-item">Home 2 (Premium)</a>
+                        </div>
+                    </li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="features.html">Features</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                    <li><a href="dashboard/overview.html">Dashboard</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <label class="theme-switch" title="Toggle Theme">
+                    <input type="checkbox" class="theme-toggle-input" id="theme-toggle-checkbox">
+                    <span class="theme-slider">
+                        <i data-lucide="sun"></i>
+                        <i data-lucide="moon" style="margin-left: auto;"></i>
+                    </span>
+                </label>
+                <button id="rtl-toggle" class="btn-icon" title="Toggle RTL"><i data-lucide="languages"></i></button>
+                <button class="hamburger" id="hamburger-btn"
+                    aria-label="Open menu"><span></span><span></span><span></span></button>
+                <a href="signup.html" class="btn btn-primary">Sign Up</a>
+            </div>
+        </div>
+    </header>
+
+    <main style="padding-top: var(--header-h);">
+        <!-- Hero -->
+        <section style="background: linear-gradient(180deg, var(--bg-card) 0%, var(--bg-page) 100%);">
+            <div class="container center-content">
+                <h1 style="font-size: 3.5rem; font-weight: 800; margin-bottom: 20px;">Get in <span
+                        style="color: var(--primary);">touch</span></h1>
+                <p style="font-size: 1.125rem; color: var(--text-muted);">Have questions or need a custom plan? Our team
+                    is here to help you build the perfect workflow.</p>
+            </div>
+        </section>
+
+        <!-- Contact Grid -->
+        <section>
+            <div class="container">
+                <div class="grid grid-2" style="gap: 60px;">
+                    <!-- Contact Form -->
+                    <div class="card">
+                        <h3 style="font-size: 1.5rem; margin-bottom: 32px;">Send us a message</h3>
+                        <form id="contact-form">
+                            <div class="grid grid-2">
+                                <div class="form-group">
+                                    <label for="name">Full Name</label>
+                                    <input type="text" id="name" placeholder="John Doe" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Email Address</label>
+                                    <input type="email" id="email" placeholder="john@example.com" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" placeholder="How can we help?" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" placeholder="Tell us more about your needs..."
+                                    required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">
+                                <i data-lucide="send"></i> Send Message
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Contact Info -->
+                    <div>
+                        <div style="margin-bottom: 40px;">
+                            <h3 style="font-size: 1.5rem; margin-bottom: 16px;">Contact Information</h3>
+                            <p style="color: var(--text-muted);">Prefer direct communication? Reach out via any of the
+                                channels below.</p>
+                        </div>
+
+                        <div style="display: flex; flex-direction: column; gap: 24px;">
+                            <div style="display: flex; gap: 20px;">
+                                <div class="btn-icon"
+                                    style="flex-shrink: 0; background: var(--input-focus); color: var(--primary); border: none;">
+                                    <i data-lucide="mail"></i>
+                                </div>
+                                <div>
+                                    <h4 style="font-size: 1rem; margin-bottom: 4px;">Email Us</h4>
+                                    <p style="color: var(--text-muted); font-size: 0.9375rem;">hello@nexflow.fictional
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div style="display: flex; gap: 20px;">
+                                <div class="btn-icon"
+                                    style="flex-shrink: 0; background: rgba(16, 185, 129, 0.1); color: var(--secondary); border: none;">
+                                    <i data-lucide="phone"></i>
+                                </div>
+                                <div>
+                                    <h4 style="font-size: 1rem; margin-bottom: 4px;">Call Us</h4>
+                                    <p style="color: var(--text-muted); font-size: 0.9375rem;">+1 (555) 000-0000</p>
+                                </div>
+                            </div>
+
+                            <div style="display: flex; gap: 20px;">
+                                <div class="btn-icon"
+                                    style="flex-shrink: 0; background: rgba(245, 158, 11, 0.1); color: #f59e0b; border: none;">
+                                    <i data-lucide="map-pin"></i>
+                                </div>
+                                <div>
+                                    <h4 style="font-size: 1rem; margin-bottom: 4px;">Visit Us</h4>
+                                    <p style="color: var(--text-muted); font-size: 0.9375rem;">123 Prototype Way, Design
+                                        City<br>Imagination, 90210</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div style="margin-top: 60px;">
+                            <h4 style="margin-bottom: 20px;">Connect with us</h4>
+                            <div style="display: flex; gap: 12px;">
+                                <a href="#" class="btn-icon"><i data-lucide="twitter"></i></a>
+                                <a href="#" class="btn-icon"><i class="fa-brands fa-github"></i></a>
+                                <a href="#" class="btn-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+                                <a href="#" class="btn-icon"><i class="fa-brands fa-instagram"></i></a>
+                                <a href="#" class="btn-icon"><i class="fa-brands fa-discord"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Support (New Section 3) -->
+        <section
+            style="background: var(--bg-card); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+            <div class="container">
+                <div class="center-content">
+                    <span style="color: var(--secondary); font-weight: 700; text-transform: uppercase;">Help
+                        Center</span>
+                    <h2 style="font-size: 2.5rem; margin: 16px 0 24px;">Commonly asked questions</h2>
+                </div>
+                <div class="grid grid-2" style="gap: 32px; margin-top: 60px;">
+                    <div class="card" style="padding: 32px;">
+                        <h4 style="margin-bottom: 12px;">What is your response time?</h4>
+                        <p style="color: var(--text-muted); font-size: 0.875rem;">Our support team typically responds
+                            within 2-4 hours during business days.</p>
+                    </div>
+                    <div class="card" style="padding: 32px;">
+                        <h4 style="margin-bottom: 12px;">Do you provide on-site training?</h4>
+                        <p style="color: var(--text-muted); font-size: 0.875rem;">Yes, for Enterprise customers we offer
+                            specialized on-site workshops and setup assistance.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Global Presence (New Section 4) -->
+        <section>
+            <div class="container">
+                <div class="center-content">
+                    <h2 style="font-size: 2.5rem; margin-bottom: 24px;">Global Presence</h2>
+                    <p style="color: var(--text-muted);">Reach us at any of our regional headquarters.</p>
+                </div>
+                <div class="grid grid-3" style="margin-top: 60px; gap: 40px;">
+                    <div class="card" style="padding: 40px; text-align: center;">
+                        <h3 style="margin-bottom: 16px;">San Francisco</h3>
+                        <p style="color: var(--text-muted); font-size: 0.9375rem;">101 Innovation Blvd, CA 94103</p>
+                    </div>
+                    <div class="card" style="padding: 40px; text-align: center;">
+                        <h3 style="margin-bottom: 16px;">London</h3>
+                        <p style="color: var(--text-muted); font-size: 0.9375rem;">42 Tech Lane, London EC1A 2BN</p>
+                    </div>
+                    <div class="card" style="padding: 40px; text-align: center;">
+                        <h3 style="margin-bottom: 16px;">Tokyo</h3>
+                        <p style="color: var(--text-muted); font-size: 0.9375rem;">5-12 Shibuya, Tokyo 150-0002</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Community Engagement (Section 5) -->
+        <section style="background: linear-gradient(135deg, var(--primary), var(--secondary)); color: white;">
+            <div class="container center-content">
+                <h2 style="font-size: 3rem; margin-bottom: 24px;">Join the movement</h2>
+                <p style="font-size: 1.25rem; opacity: 0.9; margin-bottom: 40px;">Connect with 10k+ architects in our
+                    global community.</p>
+                <div style="display: flex; gap: 24px; justify-content: center;">
+                    <a href="#" class="btn btn-secondary"
+                        style="border: 1px solid rgba(255,255,255,0.3); background: rgba(255,255,255,0.1); color: white;">
+                        <i data-lucide="discord" style="margin-right: 8px;"></i> Discord
+                    </a>
+                    <a href="#" class="btn btn-secondary"
+                        style="border: 1px solid rgba(255,255,255,0.3); background: rgba(255,255,255,0.1); color: white;">
+                        <i data-lucide="x" style="margin-right: 8px;"></i> X
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="logo" style="margin-bottom: 24px;"><i data-lucide="refresh-cw"></i> NexFlow</div>
+                    <p style="color: var(--text-muted); margin-bottom: 24px;">The modern workflow engine for developers
+                        who value speed, consistency, and beautiful design artifacts.</p>
+                    <div style="display: flex; gap: 12px; margin-top: 16px;">
+                        <a href="#" class="btn-icon" style="width: 32px; height: 32px;"><i
+                                class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" class="btn-icon" style="width: 32px; height: 32px;"><i
+                                class="fa-brands fa-github"></i></a>
+                        <a href="#" class="btn-icon" style="width: 32px; height: 32px;"><i
+                                class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#" class="btn-icon" style="width: 32px; height: 32px;"><i
+                                class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="btn-icon" style="width: 32px; height: 32px;"><i
+                                class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="btn-icon" style="width: 32px; height: 32px;"><i
+                                class="fa-brands fa-discord"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 style="margin-bottom: 24px;">Product</h4>
+                    <ul style="display: flex; flex-direction: column; gap: 12px; color: var(--text-muted);">
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                        <li><a href="login.html">Demo</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="margin-bottom: 24px;">Resources</h4>
+                    <ul style="display: flex; flex-direction: column; gap: 12px; color: var(--text-muted);">
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="#">Guides</a></li>
+                        <li><a href="#">Status</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="margin-bottom: 24px;">Legal</h4>
+                    <ul style="display: flex; flex-direction: column; gap: 12px; color: var(--text-muted);">
+                        <li><a href="#">Terms</a></li>
+                        <li><a href="#">Privacy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 NexFlow Technologies Inc.</p>
+
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+    <button id="scroll-to-top" title="Scroll to Top">
+        <i data-lucide="arrow-up"></i>
+    </button>
+    <script>
+        document.getElementById('contact-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('This is a prototype! In a real app, this form would send an email.');
+        });
+    </script>
+    <!-- Mobile Nav Overlay -->
+    <div class="mobile-nav-overlay" id="mobile-nav-overlay"></div>
+    <div class="mobile-nav-panel" id="mobile-nav-panel">
+        <div class="mobile-nav-header">
+            <span class="mobile-nav-group-label">Navigation</span>
+            <button id="mobile-nav-close" class="btn-icon" style="border:none;background:none;"><i
+                    data-lucide="x"></i></button>
+        </div>
+
+        <a href="index.html">Home (Classic)</a>
+        <a href="home-premium.html">Home (Premium)</a>
+        <a href="about.html">About</a>
+        <a href="features.html">Features</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="dashboard/overview.html">Dashboard</a>
+        <a href="signup.html" class="btn btn-primary" style="width:100%;justify-content:center;">Sign Up</a>
+
+    </div>
+</body>
+
+</html>

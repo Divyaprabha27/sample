@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Learn more about NexFlow, our mission, vision, and the team building the modern workflow engine.">
+    <meta name="keywords" content="about us, NexFlow, workflow engine, company, team">
+    <title>About Us | NexFlow Prototype</title>
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-inner">
+            <a href="index.html" class="logo">
+                <i data-lucide="refresh-cw"></i> NexFlow
+            </a>
+            <nav class="main-nav">
+                <ul>
+                    <li class="dropdown">
+                        <span class="dropdown-toggle"
+                            style="font-weight: 500; font-size: 0.9375rem; color: var(--text-muted);">Home <i
+                                data-lucide="chevron-down" style="width: 14px;"></i></span>
+                        <div class="dropdown-menu">
+                            <a href="index.html" class="dropdown-item">Home 1 (Classic)</a>
+                            <a href="home-premium.html" class="dropdown-item">Home 2 (Premium)</a>
+                        </div>
+                    </li>
+                    <li><a href="about.html" class="active">About</a></li>
+                    <li><a href="features.html">Features</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="dashboard/overview.html">Dashboard</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <label class="theme-switch" title="Toggle Theme">
+                    <input type="checkbox" class="theme-toggle-input" id="theme-toggle-checkbox">
+                    <span class="theme-slider">
+                        <i data-lucide="sun"></i>
+                        <i data-lucide="moon" style="margin-left: auto;"></i>
+                    </span>
+                </label>
+                <button id="rtl-toggle" class="btn-icon" title="Toggle RTL"><i data-lucide="languages"></i></button>
+                <button class="hamburger" id="hamburger-btn"
+                    aria-label="Open menu"><span></span><span></span><span></span></button>
+                <a href="signup.html" class="btn btn-primary">Sign Up</a>
+            </div>
+        </div>
+    </header>
+
+    <main style="padding-top: var(--header-h);">
+        <!-- Hero Section -->
+        <section style="background: linear-gradient(180deg, var(--bg-card) 0%, var(--bg-page) 100%);">
+            <div class="container">
+                <div class="grid grid-2" style="align-items: center; gap: 80px;">
+                    <div>
+                        <h1 style="font-size: 4rem; line-height: 1.1; font-weight: 800; margin-bottom: 24px;">Our
+                            mission is to <span style="color: var(--primary);">humanize</span> workflow logic.</h1>
+                        <p style="font-size: 1.25rem; color: var(--text-muted); margin-bottom: 40px;">NexFlow was born
+                            from a simple observation: developers spend 60% of their time on boilerplate logic. We built
+                            the engine that handles the repetitive, so you can build the revolutionary.</p>
+                        <div style="display: flex; gap: 24px;">
+                            <div>
+                                <div style="font-size: 2rem; font-weight: 800; color: var(--text-main);">10k+</div>
+                                <div style="color: var(--text-muted); font-size: 0.875rem;">Users</div>
+                            </div>
+                            <div style="width: 1px; background: var(--border);"></div>
+                            <div>
+                                <div style="font-size: 2rem; font-weight: 800; color: var(--text-main);">500+</div>
+                                <div style="color: var(--text-muted); font-size: 0.875rem;">Partners</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div style="position: relative;">
+                        <img src="assets/images/about_team.png" alt="NexFlow Team Interaction"
+                            style="border-radius: 24px; width: 100%;">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Story Section -->
+        <section>
+            <div class="container center-content">
+                <span style="color: var(--secondary); font-weight: 700; text-transform: uppercase;">Our Story</span>
+                <h2 style="font-size: 2.5rem; margin: 16px 0 32px;">From a simple script to a global engine</h2>
+                <p style="color: var(--text-muted); font-size: 1.125rem;">In 2024, our founders realized that the gap
+                    between design vision and technical implementation was too wide. They enviisoned a world where
+                    code-first logic and design-first interfaces co-existed perfectly. NexFlow is the realization of
+                    that dream.</p>
+            </div>
+        </section>
+
+        <!-- Values (Using images/visuals instead of small icons) -->
+        <section style="background: var(--bg-page);">
+            <div class="container">
+                <h2 style="font-size: 2.5rem; text-align: center; margin-bottom: 60px;">What defines us</h2>
+                <div class="grid grid-3">
+                    <div class="card" style="padding: 0; overflow: hidden; border: none; background: var(--bg-card);">
+                        <img src="https://picsum.photos/seed/value1/400/250" alt="Innovation"
+                            style="width: 100%; height: 200px; object-fit: cover;">
+                        <div style="padding: 24px;">
+                            <h3 style="margin-bottom: 12px;">Relentless Innovation</h3>
+                            <p style="color: var(--text-muted); font-size: 0.9375rem;">We're never satisfied. We're
+                                constantly pushing the limits of what a workflow can do.</p>
+                        </div>
+                    </div>
+                    <div class="card" style="padding: 0; overflow: hidden; border: none; background: var(--bg-card);">
+                        <img src="https://picsum.photos/seed/value2/400/250" alt="Simplicity"
+                            style="width: 100%; height: 200px; object-fit: cover;">
+                        <div style="padding: 24px;">
+                            <h3 style="margin-bottom: 12px;">Radical Simplicity</h3>
+                            <p style="color: var(--text-muted); font-size: 0.9375rem;">Complexity is the enemy of speed.
+                                We strip away the noise so you can focus on clarity.</p>
+                        </div>
+                    </div>
+                    <div class="card" style="padding: 0; overflow: hidden; border: none; background: var(--bg-card);">
+                        <img src="https://picsum.photos/seed/value3/400/250" alt="Trust"
+                            style="width: 100%; height: 200px; object-fit: cover;">
+                        <div style="padding: 24px;">
+                            <h3 style="margin-bottom: 12px;">Unwavering Trust</h3>
+                            <p style="color: var(--text-muted); font-size: 0.9375rem;">Your data's security is our
+                                baseline. We build trust through transparency and performance.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Global Presence (New Section 4) -->
+        <section
+            style="background: var(--bg-card); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+            <div class="container">
+                <div class="grid grid-2" style="align-items: center; gap: 80px;">
+                    <div>
+                        <h2 style="font-size: 2.5rem; margin-bottom: 24px;">Global from Day One</h2>
+                        <p style="color: var(--text-muted); font-size: 1.125rem; margin-bottom: 32px;">Our team is
+                            spread across 12 countries, bringing a diverse set of perspectives to solving some of the
+                            hardest problems in engineering and design.</p>
+                        <div class="grid grid-2" style="gap: 24px;">
+                            <div>
+                                <h4 style="font-size: 1.125rem; margin-bottom: 8px;">London, UK</h4>
+                                <p style="color: var(--text-muted); font-size: 0.875rem;">Design Hub & Strategy</p>
+                            </div>
+                            <div>
+                                <h4 style="font-size: 1.125rem; margin-bottom: 8px;">San Francisco, CA</h4>
+                                <p style="color: var(--text-muted); font-size: 0.875rem;">Core Engineering</p>
+                            </div>
+                        </div>
+                    </div>
+                    <img src="https://picsum.photos/seed/map/600/400" alt="Global Map"
+                        style="border-radius: 20px; box-shadow: var(--shadow-md);">
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA (Section 5) -->
+        <section class="center-content">
+            <h2 style="font-size: 2.5rem; margin-bottom: 24px;">Work with us</h2>
+            <p style="color: var(--text-muted); margin-bottom: 40px;">Join the movement that's redefining the building
+                blocks of the web.</p>
+            <div style="display: flex; gap: 16px; justify-content: center;">
+                <a href="signup.html" class="btn btn-primary">Start for Free</a>
+                <a href="contact.html" class="btn btn-secondary">Contact Us</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="logo" style="margin-bottom: 24px;"><i data-lucide="refresh-cw"></i> NexFlow</div>
+                    <p style="color: var(--text-muted); margin-bottom: 24px;">The modern workflow engine for developers
+                        who value speed, consistency, and beautiful design artifacts.</p>
+                    <div style="display: flex; gap: 12px; margin-top: 16px;">
+                        <a href="#" class="btn-icon" style="width: 32px; height: 32px;"><i
+                                class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" class="btn-icon" style="width: 32px; height: 32px;"><i
+                                class="fa-brands fa-github"></i></a>
+                        <a href="#" class="btn-icon" style="width: 32px; height: 32px;"><i
+                                class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#" class="btn-icon" style="width: 32px; height: 32px;"><i
+                                class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="btn-icon" style="width: 32px; height: 32px;"><i
+                                class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="btn-icon" style="width: 32px; height: 32px;"><i
+                                class="fa-brands fa-discord"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 style="margin-bottom: 24px;">Product</h4>
+                    <ul style="display: flex; flex-direction: column; gap: 12px; color: var(--text-muted);">
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                        <li><a href="login.html">Demo</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="margin-bottom: 24px;">Resources</h4>
+                    <ul style="display: flex; flex-direction: column; gap: 12px; color: var(--text-muted);">
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="#">Guides</a></li>
+                        <li><a href="#">Status</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="margin-bottom: 24px;">Legal</h4>
+                    <ul style="display: flex; flex-direction: column; gap: 12px; color: var(--text-muted);">
+                        <li><a href="#">Terms</a></li>
+                        <li><a href="#">Privacy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 NexFlow Technologies Inc.</p>
+
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+    <button id="scroll-to-top" title="Scroll to Top">
+        <i data-lucide="arrow-up"></i>
+    </button>
+    <!-- Mobile Nav Overlay -->
+    <div class="mobile-nav-overlay" id="mobile-nav-overlay"></div>
+    <div class="mobile-nav-panel" id="mobile-nav-panel">
+        <div class="mobile-nav-header">
+            <span class="mobile-nav-group-label">Navigation</span>
+            <button id="mobile-nav-close" class="btn-icon" style="border:none;background:none;"><i
+                    data-lucide="x"></i></button>
+        </div>
+
+        <a href="index.html">Home (Classic)</a>
+        <a href="home-premium.html">Home (Premium)</a>
+        <a href="about.html" class="active">About</a>
+        <a href="features.html">Features</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+        <a href="dashboard/overview.html">Dashboard</a>
+        <a href="signup.html" class="btn btn-primary" style="width:100%;justify-content:center;">Sign Up</a>
+
+    </div>
+</body>
+
+</html>

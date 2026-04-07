@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Admin Dashboard</title>
+    <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <style>
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 24px;
+        }
+
+        @media (max-width: 600px) {
+            .project-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .project-card {
+            position: relative;
+        }
+
+        .tag {
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .tag-high {
+            background: rgba(239, 68, 68, 0.1);
+            color: #ef4444;
+        }
+
+        .tag-medium {
+            background: rgba(245, 158, 11, 0.1);
+            color: #f59e0b;
+        }
+
+        .tag-low {
+            background: rgba(16, 185, 129, 0.1);
+            color: #10b981;
+        }
+
+        .progress-bar {
+            height: 8px;
+            background: var(--border);
+            border-radius: 10px;
+            overflow: hidden;
+            margin-top: 12px;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: var(--primary);
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="dash-layout">
+        <!-- Sidebar -->
+
+        <aside class="sidebar">
+            <button id="sidebar-close" class="sidebar-close"><i data-lucide="x"></i></button>
+            <a href="../index.html" class="logo" style="margin-bottom: 40px;">
+                <i data-lucide="refresh-cw"></i> NexFlow
+            </a>
+            <nav class="sidebar-nav" style="margin-top: 0;">
+                <a href="overview.html" class="sidebar-link"><i data-lucide="layout-dashboard"></i> Overview</a>
+                <a href="analytics.html" class="sidebar-link"><i data-lucide="line-chart"></i> Analytics</a>
+                <a href="projects.html" class="sidebar-link active"><i data-lucide="briefcase"></i> Projects</a>
+                <a href="messages.html" class="sidebar-link"><i data-lucide="message-square"></i> Messages</a>
+                <a href="reports.html" class="sidebar-link"><i data-lucide="file-text"></i> Reports</a>
+                <a href="settings.html" class="sidebar-link"><i data-lucide="settings"></i> Settings</a>
+            </nav>
+            <div style="margin-top: auto;">
+                <a href="../login.html" class="sidebar-link" style="color: #ef4444;"><i data-lucide="log-out"></i>
+                    Logout</a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="dash-main">
+            <header class="dash-header">
+                <a href="../index.html" class="logo">
+                    <i data-lucide="refresh-cw"></i> NexFlow
+                </a>
+                <h2 class="dash-title" style="font-size: 1.25rem;">Active Projects</h2>
+
+                <div class="header-controls">
+                    <label class="theme-switch" title="Toggle Theme">
+                        <input type="checkbox" class="theme-toggle-input" id="theme-toggle-checkbox">
+                        <span class="theme-slider">
+                            <i data-lucide="sun"></i>
+                            <i data-lucide="moon" style="margin-left: auto;"></i>
+                        </span>
+                    </label>
+                    <button id="rtl-toggle" class="btn-icon"><i data-lucide="languages"></i></button>
+                    <button id="sidebar-mobile-toggle" class="btn-icon" style="display: none;"><i
+                            data-lucide="menu"></i></button>
+                </div>
+
+                <div class="header-user-group">
+                    <button class="btn-icon"><i data-lucide="bell"></i></button>
+                    <div class="header-profile" style="display: flex; align-items: center; gap: 12px;">
+                        <img src="https://i.pravatar.cc/150?u=alex" alt="Profile"
+                            style="width: 32px; height: 32px; border-radius: 50%;">
+                        <span style="font-weight: 600; font-size: 0.875rem;">Alex J.</span>
+                    </div>
+                </div>
+            </header>
+
+            <div class="dash-content">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 32px;">
+                    <div>
+                        <h1 style="font-size: 1.75rem; margin-bottom: 8px;">Manage Your Portfolio</h1>
+                        <p style="color: var(--text-muted);">Monitor progress and collaborate on all your ongoing tasks.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="project-grid">
+                    <div class="card project-card">
+                        <div
+                            style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 16px;">
+                            <span class="tag tag-high">High Priority</span>
+                            <button class="btn-icon"
+                                style="width: 24px; height: 24px; border: none; background: transparent;"><i
+                                    data-lucide="more-vertical"></i></button>
+                        </div>
+                        <h3 style="font-size: 1.125rem; margin-bottom: 8px;">Cloud Migration v2</h3>
+                        <p style="color: var(--text-muted); font-size: 0.875rem; margin-bottom: 24px;">Moving legacy
+                            storage to the new high-performance NVMe nodes.</p>
+                        <div
+                            style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; font-size: 0.8125rem;">
+                            <span>Progress</span>
+                            <span style="font-weight: 700;">75%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 75%;"></div>
+                        </div>
+                        <div
+                            style="display: flex; justify-content: space-between; align-items: center; margin-top: 24px;">
+                            <div
+                                style="display: flex; mask-image: linear-gradient(to right, black 80%, transparent 100%); -webkit-mask-image: linear-gradient(to right, black 80%, transparent 100%);">
+                                <img src="https://i.pravatar.cc/150?u=12"
+                                    style="width: 32px; height: 32px; border-radius: 50%; border: 2px solid var(--bg-card);">
+                                <img src="https://i.pravatar.cc/150?u=13"
+                                    style="width: 32px; height: 32px; border-radius: 50%; border: 2px solid var(--bg-card); margin-left: -12px;">
+                                <img src="https://i.pravatar.cc/150?u=14"
+                                    style="width: 32px; height: 32px; border-radius: 50%; border: 2px solid var(--bg-card); margin-left: -12px;">
+                            </div>
+                            <span style="font-size: 0.75rem; color: var(--text-muted);"><i data-lucide="message-circle"
+                                    style="width: 14px; display: inline-block;"></i> 8 Comments</span>
+                        </div>
+                    </div>
+
+                    <div class="card project-card">
+                        <div
+                            style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 16px;">
+                            <span class="tag tag-medium">Medium</span>
+                            <button class="btn-icon"
+                                style="width: 24px; height: 24px; border: none; background: transparent;"><i
+                                    data-lucide="more-vertical"></i></button>
+                        </div>
+                        <h3 style="font-size: 1.125rem; margin-bottom: 8px;">UI Design System</h3>
+                        <p style="color: var(--text-muted); font-size: 0.875rem; margin-bottom: 24px;">Finalizing the
+                            color tokens and accessibility guidelines for the core SDK.</p>
+                        <div
+                            style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; font-size: 0.8125rem;">
+                            <span>Progress</span>
+                            <span style="font-weight: 700;">40%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 40%; background: #f59e0b;"></div>
+                        </div>
+                        <div
+                            style="display: flex; justify-content: space-between; align-items: center; margin-top: 24px;">
+                            <div style="display: flex;">
+                                <img src="https://i.pravatar.cc/150?u=15"
+                                    style="width: 32px; height: 32px; border-radius: 50%; border: 2px solid var(--bg-card);">
+                                <img src="https://i.pravatar.cc/150?u=16"
+                                    style="width: 32px; height: 32px; border-radius: 50%; border: 2px solid var(--bg-card); margin-left: -12px;">
+                            </div>
+                            <span style="font-size: 0.75rem; color: var(--text-muted);"><i data-lucide="message-circle"
+                                    style="width: 14px; display: inline-block;"></i> 3 Comments</span>
+                        </div>
+                    </div>
+
+                    <div class="card project-card">
+                        <div
+                            style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 16px;">
+                            <span class="tag tag-low">Optimization</span>
+                            <button class="btn-icon"
+                                style="width: 24px; height: 24px; border: none; background: transparent;"><i
+                                    data-lucide="more-vertical"></i></button>
+                        </div>
+                        <h3 style="font-size: 1.125rem; margin-bottom: 8px;">Database Sharding</h3>
+                        <p style="color: var(--text-muted); font-size: 0.875rem; margin-bottom: 24px;">Redefining the
+                            partition keys for the global user table to improve query speed.</p>
+                        <div
+                            style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; font-size: 0.8125rem;">
+                            <span>Progress</span>
+                            <span style="font-weight: 700;">90%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 90%; background: var(--secondary);"></div>
+                        </div>
+                        <div
+                            style="display: flex; justify-content: space-between; align-items: center; margin-top: 24px;">
+                            <div style="display: flex;">
+                                <img src="https://i.pravatar.cc/150?u=17"
+                                    style="width: 32px; height: 32px; border-radius: 50%; border: 2px solid var(--bg-card);">
+                            </div>
+                            <span style="font-size: 0.75rem; color: var(--text-muted);"><i data-lucide="message-circle"
+                                    style="width: 14px; display: inline-block;"></i> 12 Comments</span>
+                        </div>
+                    </div>
+
+                    <div class="card project-card">
+                        <div
+                            style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 16px;">
+                            <span class="tag tag-low">New</span>
+                            <button class="btn-icon"
+                                style="width: 24px; height: 24px; border: none; background: transparent;"><i
+                                    data-lucide="more-vertical"></i></button>
+                        </div>
+                        <h3 style="font-size: 1.125rem; margin-bottom: 8px;">Marketing LP Redesign</h3>
+                        <p style="color: var(--text-muted); font-size: 0.875rem; margin-bottom: 24px;">Drafting initial
+                            wireframes for the Q3 campaign landing page with experimental grids.</p>
+                        <div
+                            style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; font-size: 0.8125rem;">
+                            <span>Progress</span>
+                            <span style="font-weight: 700;">10%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 10%;"></div>
+                        </div>
+                        <div
+                            style="display: flex; justify-content: space-between; align-items: center; margin-top: 24px;">
+                            <div style="display: flex;">
+                                <img src="https://i.pravatar.cc/150?u=18"
+                                    style="width: 32px; height: 32px; border-radius: 50%; border: 2px solid var(--bg-card);">
+                                <img src="https://i.pravatar.cc/150?u=19"
+                                    style="width: 32px; height: 32px; border-radius: 50%; border: 2px solid var(--bg-card); margin-left: -12px;">
+                            </div>
+                            <span style="font-size: 0.75rem; color: var(--text-muted);"><i data-lucide="message-circle"
+                                    style="width: 14px; display: inline-block;"></i> 0 Comments</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="../assets/js/main.js"></script>
+    <!-- Sidebar Overlay for Mobile -->
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+</body>
+
+</html>

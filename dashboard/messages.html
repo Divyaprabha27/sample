@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Messages | Admin Dashboard</title>
+    <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <style>
+        .msg-layout {
+            display: grid;
+            grid-template-columns: 320px 1fr;
+            height: calc(100vh - 144px);
+            background: var(--bg-card);
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--border);
+            overflow: hidden;
+        }
+
+        @media (max-width: 992px) {
+            .msg-layout {
+                grid-template-columns: 1fr;
+                height: auto;
+                min-height: 500px;
+            }
+            .msg-list {
+                border-right: none;
+                border-bottom: 1px solid var(--border);
+                max-height: 300px;
+            }
+        }
+
+        .msg-list {
+            border-right: 1px solid var(--border);
+            overflow-y: auto;
+        }
+
+        [dir="rtl"] .msg-list {
+            border-right: none;
+            border-left: 1px solid var(--border);
+        }
+
+        .msg-item {
+            padding: 20px;
+            border-bottom: 1px solid var(--border);
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .msg-item:hover,
+        .msg-item.active {
+            background: var(--input-focus);
+        }
+
+        .msg-content {
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+
+        .msg-header-inner {
+            padding: 20px;
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .msg-body {
+            flex: 1;
+            padding: 32px;
+            overflow-y: auto;
+            background: var(--bg-page);
+        }
+
+        .msg-input {
+            padding: 20px;
+            border-top: 1px solid var(--border);
+            display: flex;
+            gap: 12px;
+        }
+
+        .bubble {
+            max-width: 70%;
+            padding: 12px 16px;
+            border-radius: 12px;
+            margin-bottom: 16px;
+            font-size: 0.9375rem;
+        }
+
+        .bubble-in {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            align-self: flex-start;
+        }
+
+        .bubble-out {
+            background: var(--primary);
+            color: white;
+            align-self: flex-end;
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="dash-layout">
+        <!-- Sidebar -->
+
+        <aside class="sidebar">
+            <button id="sidebar-close" class="sidebar-close"><i data-lucide="x"></i></button>
+            <a href="../index.html" class="logo" style="margin-bottom: 40px;">
+                <i data-lucide="refresh-cw"></i> NexFlow
+            </a>
+            <nav class="sidebar-nav" style="margin-top: 0;">
+                <a href="overview.html" class="sidebar-link"><i data-lucide="layout-dashboard"></i> Overview</a>
+                <a href="analytics.html" class="sidebar-link"><i data-lucide="line-chart"></i> Analytics</a>
+                <a href="projects.html" class="sidebar-link"><i data-lucide="briefcase"></i> Projects</a>
+                <a href="messages.html" class="sidebar-link active"><i data-lucide="message-square"></i> Messages</a>
+                <a href="reports.html" class="sidebar-link"><i data-lucide="file-text"></i> Reports</a>
+                <a href="settings.html" class="sidebar-link"><i data-lucide="settings"></i> Settings</a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="dash-main">
+            <header class="dash-header">
+                <a href="../index.html" class="logo">
+                    <i data-lucide="refresh-cw"></i> NexFlow
+                </a>
+                <h2 class="dash-title" style="font-size: 1.25rem;">Communications</h2>
+
+                <div class="header-controls">
+                    <label class="theme-switch" title="Toggle Theme">
+                        <input type="checkbox" class="theme-toggle-input" id="theme-toggle-checkbox">
+                        <span class="theme-slider">
+                            <i data-lucide="sun"></i>
+                            <i data-lucide="moon" style="margin-left: auto;"></i>
+                        </span>
+                    </label>
+                    <button id="rtl-toggle" class="btn-icon"><i data-lucide="languages"></i></button>
+                    <button id="sidebar-mobile-toggle" class="btn-icon" style="display: none;"><i
+                            data-lucide="menu"></i></button>
+                </div>
+
+                <div class="header-user-group">
+                    <button class="btn-icon"><i data-lucide="bell"></i></button>
+                    <div class="header-profile" style="display: flex; align-items: center; gap: 12px;">
+                        <img src="https://i.pravatar.cc/150?u=alex" alt="Profile"
+                            style="width: 32px; height: 32px; border-radius: 50%;">
+                        <span style="font-weight: 600; font-size: 0.875rem;">Alex J.</span>
+                    </div>
+                </div>
+            </header>
+
+            <div class="dash-content">
+                <div class="msg-layout">
+                    <!-- Conversations List -->
+                    <div class="msg-list">
+                        <div style="padding: 16px;">
+                            <input type="text" placeholder="Search messages..."
+                                style="padding: 8px 12px; font-size: 0.8125rem;">
+                        </div>
+                        <div class="msg-item active">
+                            <div style="display: flex; gap: 12px;">
+                                <img src="https://i.pravatar.cc/150?u=sarah"
+                                    style="width: 40px; height: 40px; border-radius: 50%;">
+                                <div style="flex: 1;">
+                                    <div style="display: flex; justify-content: space-between; margin-bottom: 4px;">
+                                        <h4 style="font-size: 0.875rem;">Sarah Chen</h4>
+                                        <span style="font-size: 0.6875rem; color: var(--text-muted);">10:45 AM</span>
+                                    </div>
+                                    <p
+                                        style="font-size: 0.8125rem; color: var(--text-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
+                                        Hey Alex, can we review the new dashboard mockups?</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="msg-item">
+                            <div style="display: flex; gap: 12px;">
+                                <img src="https://i.pravatar.cc/150?u=mike"
+                                    style="width: 40px; height: 40px; border-radius: 50%;">
+                                <div style="flex: 1;">
+                                    <div style="display: flex; justify-content: space-between; margin-bottom: 4px;">
+                                        <h4 style="font-size: 0.875rem;">Michael Rod</h4>
+                                        <span style="font-size: 0.6875rem; color: var(--text-muted);">Yesterday</span>
+                                    </div>
+                                    <p
+                                        style="font-size: 0.8125rem; color: var(--text-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
+                                        The API integration is finally complete. Testing now.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="msg-item">
+                            <div style="display: flex; gap: 12px;">
+                                <img src="https://i.pravatar.cc/150?u=jess"
+                                    style="width: 40px; height: 40px; border-radius: 50%;">
+                                <div style="flex: 1;">
+                                    <div style="display: flex; justify-content: space-between; margin-bottom: 4px;">
+                                        <h4 style="font-size: 0.875rem;">Jessica Wu</h4>
+                                        <span style="font-size: 0.6875rem; color: var(--text-muted);">Oct 22</span>
+                                    </div>
+                                    <p
+                                        style="font-size: 0.8125rem; color: var(--text-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
+                                        Thanks for the feedback on the Lumos project!</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Chat View -->
+                    <div class="msg-content">
+                        <div class="msg-header-inner">
+                            <div style="display: flex; align-items: center; gap: 12px;">
+                                <img src="https://i.pravatar.cc/150?u=sarah"
+                                    style="width: 36px; height: 36px; border-radius: 50%;">
+                                <div>
+                                    <h4 style="font-size: 0.9375rem;">Sarah Chen</h4>
+                                    <span style="font-size: 0.75rem; color: var(--secondary); font-weight: 600;">Active
+                                        Now</span>
+                                </div>
+                            </div>
+                            <div style="display: flex; gap: 12px;">
+                                <button class="btn-icon"
+                                    style="width: 32px; height: 32px; border: none; background: transparent;"><i
+                                        data-lucide="phone"></i></button>
+                                <button class="btn-icon"
+                                    style="width: 32px; height: 32px; border: none; background: transparent;"><i
+                                        data-lucide="video"></i></button>
+                                <button class="btn-icon"
+                                    style="width: 32px; height: 32px; border: none; background: transparent;"><i
+                                        data-lucide="info"></i></button>
+                            </div>
+                        </div>
+
+                        <div class="msg-body" style="display: flex; flex-direction: column;">
+                            <div class="bubble bubble-in">Hi Alex! Did you manage to look at the latest components?
+                            </div>
+                            <div class="bubble bubble-in">I think we might need to adjust the primary color slightly for
+                                better contrast on dark backgrounds.</div>
+                            <div class="bubble bubble-out">Hey Sarah! Yes, I was just looking at them. I agree on the
+                                contrast part.</div>
+                            <div class="bubble bubble-out">I've updated the CSS variables. Take a look at the prototype
+                                now.</div>
+                            <div class="bubble bubble-in">Wow, that looks much better! The indigo `#6366f1` is really
+                                popping now.</div>
+                        </div>
+
+                        <div class="msg-input">
+                            <button class="btn-icon"
+                                style="border: none; background: transparent; color: var(--text-muted);"><i
+                                    data-lucide="paperclip"></i></button>
+                            <input type="text" placeholder="Type your message here..."
+                                style="flex: 1; border-radius: 20px;">
+                            <button class="btn btn-primary" style="padding: 0 16px; border-radius: 20px;"><i
+                                    data-lucide="send"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="../assets/js/main.js"></script>
+    <!-- Sidebar Overlay for Mobile -->
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+</body>
+
+</html>
